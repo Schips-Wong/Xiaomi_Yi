@@ -334,7 +334,7 @@ class App:
 						data_dec = json.loads(self.Jsondata)
 						if self.DebugMode:
 							self.DebugLog("JsonData", data_dec)
-						self.Jsondata = ""
+						self.Jsondata = b""
 						self.Jsonflip = 0
 						if "msg_id" in data_dec.keys():
 							if data_dec["msg_id"] == 257:
@@ -380,7 +380,7 @@ class App:
 
 
 	def JsonReader(self):
-		self.Jsondata = ""
+		self.Jsondata = b""
 		self.Jsoncounter = 0
 		self.Jsonflip = 0
 		initcounter = 0
